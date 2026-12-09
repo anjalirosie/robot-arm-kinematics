@@ -1,6 +1,8 @@
 # robot-arm-kinematics
 
-Forward kinematics, Jacobians and inverse kinematics for robot arms. I did a 3-link planar arm first to understand it, then a UR5 using DH parameters. There's also a C++/Eigen version of the UR5 IK.
+If you want a robot arm to grab a cup, you know where the cup is, but you have to work out how to bend every joint to get the hand there. This project does that math.
+
+**Technical side:** Forward kinematics, Jacobians and inverse kinematics for robot arms. I did a 3-link planar arm first to understand it, then a UR5 using DH parameters. There's also a C++/Eigen version of the UR5 IK.
 
 ![planar arm](media/planar_star.gif) ![UR5](media/ur5_ik.gif)
 
